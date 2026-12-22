@@ -12,6 +12,11 @@ RUN sed -i 's/\r$//' /usr/local/bin/mealie-addon-run \
     && sed -i '1s/^\xEF\xBB\xBF//' /usr/local/bin/mealie-addon-run \
     && chmod +x /usr/local/bin/mealie-addon-run
 
+
+RUN od -An -tx1 -N32 /usr/local/bin/mealie-addon-run
+
+RUN /bin/sh -n /usr/local/bin/mealie-addon-run
+
 EXPOSE 9000
 
-ENTRYPOINT ["/usr/local/bin/mealie-addon-run"]
+ENTRYPOINT ["/bin/sh", "/usr/local/bin/mealie-addon-run"]
