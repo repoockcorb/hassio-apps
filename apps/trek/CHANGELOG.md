@@ -1,3 +1,7 @@
+## 5.3.1
+
+- Update to upstream v5.3.1.
+
 ## 5.3.0
 
 - Update to upstream v5.3.0.

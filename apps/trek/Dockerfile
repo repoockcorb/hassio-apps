@@ -1,4 +1,4 @@
-FROM docker.io/mauriceboe/trek:5.3.0
+FROM docker.io/mauriceboe/trek:5.3.1
 
 RUN rm -rf /app/data /app/uploads \
     && ln -s /data/trek /app/data \
